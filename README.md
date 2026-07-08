@@ -48,22 +48,22 @@ This repository contains the comprehensive **Capstone 1 Enterprise Architecture 
 
 ```text
 community-garden-manager/
-├── docs/                             # Capstone 1 Architecture Documentation Package
-│   ├── architecture.md               # Executive architecture, tech stack & offline strategy
-│   ├── database-schema.md            # 3NF schema explanation, data dictionary & indexing
-│   ├── supabase-schema.sql           # Production-ready, executable Supabase SQL migration script
-│   ├── erd.md                        # Mermaid.js ERD with cardinality & ownership rules
-│   ├── api-contracts.md              # Supabase JS SDK query contracts & universal response envelopes
-│   ├── rls-security.md               # Zero-trust RLS architecture, RBAC matrix & SQL policies
-│   ├── validation-plan.md            # 3-tier validation defense, XSS prevention & Zod schemas
-│   ├── performance-plan.md           # Slow 3G optimization, LCP/FID/CLS targets & caching strategy
-│   ├── accessibility-plan.md         # 100% Lighthouse score roadmap, ARIA & keyboard rules
-│   ├── telemetry-plan.md             # Dual-stream audit logging, event schemas & privacy rules
-│   ├── edge-cases.md                 # Empty state primitives, loading skeletons & OCC locking
-│   └── design-system.md              # Enterprise monochrome tokens, spacing scale & component rules
-├── .env.example                      # Environment variable placeholders & security instructions
-├── .gitignore                        # Production gitignore protecting secrets & build artifacts
-└── README.md                         # Project overview, architectural summary & Definition of Done
+├── docs/                            
+│   ├── architecture.md              
+│   ├── database-schema.md            
+│   ├── supabase-schema.sql          
+│   ├── erd.md                        
+│   ├── api-contracts.md              
+│   ├── rls-security.md              
+│   ├── validation-plan.md            
+│   ├── performance-plan.md           
+│   ├── accessibility-plan.md         
+│   ├── telemetry-plan.md             
+│   ├── edge-cases.md                 
+│   └── design-system.md             
+├── .env.example                     
+├── .gitignore                       
+└── README.md                         
 ```
 
 ---
